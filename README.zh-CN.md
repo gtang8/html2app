@@ -14,7 +14,7 @@ html2app 用纯 Dart 在你自己的设备上构建并签署 APK，方法是给�
 
 ## 亮点
 
-- **打开即用** — 网页版 https://elvisl8.github.io/html2app/ 不用安装，最新开发版在 https://elvisl8.github.io/html2app/dev/。生成器本身也有 Android、iOS、Linux、Windows、macOS 原生应用。
+- **打开即用** — 网页版 https://elvisl8.github.io/html2app/ 不用安装，最新开发版在 https://elvisl8.github.io/html2app/dev/。 生成器本身也有 Android、iOS、Linux、Windows、macOS 原生应用。
 - **三种来源** — 网址、根目录含 `index.html` 的文件夹（子文件夹保留，相对链接、图片和脚本照常工作），或一个自包含的 `.html` 文件。
 - **真正离线** — 文件夹或单个文件来源的网站打进 APK 的 `assets/site/`，从设备本地加载，不用联网。
 - **密钥在你手里，更新不断档** — 首次使用生成签名密钥，存在本机。用同一个包名重新生成，安装时就是原地更新。备份密钥后可以在任何设备上恢复。
